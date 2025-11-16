@@ -1,0 +1,9 @@
+/.git/
+/.idea/
+/out/
+/bin/
+/target/
+*.class
+/hotel/
+*.log
+*.tmp
